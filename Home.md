@@ -33,7 +33,7 @@ Please visit the relevant pages for more detailed information about the respecti
   * [Profession Skill Gains]
   * [Party/Group Loot]
   * [Travel Points]
-* [Positioning, Sizing, and Styling]
+* [Positioning, Sizing, Styling, etc.]
   * [Positioning]
   * [Sizing]
   * [Styling]
