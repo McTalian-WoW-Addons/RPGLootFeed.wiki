@@ -35,6 +35,7 @@ The image above shows the various elements of a loot feed row. The following is 
 
 Please visit the relevant pages for more detailed information about customizing the various features of RPGLootFeed.
 
+* [Blizzard Overrides]
 * [Positioning, Sizing, Styling, etc.]
   * [Positioning]
   * [Sizing]
@@ -56,6 +57,12 @@ Please visit the relevant pages for more detailed information about customizing 
 [GitHub Issues page]: https://github.com/Mctalian/RPGLootFeed/issues/new/choose
 [Speedy AutoLoot]: https://www.curseforge.com/wow/addons/speedyautoloot
 
+[Blizzard Overrides]: ./BlizzardOverrides
+[Positioning, Sizing, Styling, etc.]: ./Visual
+[Positioning]: ./Positioning
+[Sizing]: ./Sizing
+[Styling]: ./Styling
+[Animations]: ./Animations
 [Loot Feeds]: ./LootFeeds
 [Item Loot]: ./ItemLoot
 [Currency Loot]: ./CurrencyLoot
@@ -65,10 +72,5 @@ Please visit the relevant pages for more detailed information about customizing 
 [Profession Skill Gains]: ./ProfessionSkillGains
 [Party/Group Loot]: ./PartyGroupLoot
 [Travel Points]: ./TravelPoints
-[Positioning, Sizing, Styling, etc.]: ./Visual
-[Positioning]: ./Positioning
-[Sizing]: ./Sizing
-[Styling]: ./Styling
-[Animations]: ./Animations
 [General Features]: ./GeneralFeatures
 [Loot History]: ./LootHistory
