@@ -20,33 +20,27 @@ If you'd like the game's default XP Gain text to stop showing in the middle of t
 
 TODO
 
-## Loot Feeds
+## Additional Details
 
-RPGLootFeed doesn't just show you the items you looted! It supports multiple "data feeds" along with many customization options for each one.
+Please visit the relevant pages for more detailed information about the respective features of RPGLootFeed.
 
-- [Item Loot] - All actual "items" that you loot: equippable items, consumables, crafting reagents, etc.
-- [Currency Loot] (Retail only, > Shadowlands) - Valorstones, expansion/patch-specific upgrade crests, profession specialization points, etc.
-- [Money Loot] - Gold, silver, and copper gained (or lost).
-- [Experience Gains] - XP gained from killing mobs, completing quests, etc.
-- [Faction Reputation] - Reputation gained with factions including "Major Factions", "Paragon Factions", and Delve Companion Experience.
-- [Profession Skill Gains] - When your skill in mining, fishing, enchanting, etc. increases.
-- [Party/Group Loot] - Items that are looted by other players in your party or raid group.
-- [Travel Points] (Retail only) - The Trading Post "Traveler's Journey" points that are earned by completing activities each month.
+* [Loot Feeds]
+  * [Item Loot]
+  * [Currency Loot]
+  * [Money Loot]
+  * [Experience Gains]
+  * [Faction Reputation]
+  * [Profession Skill Gains]
+  * [Party/Group Loot]
+  * [Travel Points]
+* [Positioning, Sizing, and Styling]
+  * [Positioning]
+  * [Sizing]
+  * [Styling]
+* [General Features]
+  * [Loot History]
 
-## Positioning, Sizing, and Styling
-
-Currently there are two configurable "feed" frames/windows: The "Main Feed" and the "Party Feed" (if enabled, see [Party/Group Loot] for more details). Each frame can be positioned, sized, and styled independently.
-
-[Positioning] can be set using numeric values and relative anchors, or by dragging the frame when the RPGLootFeed Options Window is showing (`/rlf`) or "Edit Mode" is enabled/active.
-
-[Sizing] of each frame/window itself is determined by the number of rows and the height and padding (more like "margins" if you're familiar with CSS/HTML styling) of each row and the feed width.
-
-[Styling] includes font customization, background colors, borders, and more.
-
-## Loot History
-
-While there is a [Loot History] feature in RPGLootFeed, having a chat tab for loot can be enough for some players. If you prefer to see the loot history in the RPGLootFeed style, though, you can enable the Loot History feature in the settings.
-
+[Loot Feeds]: ./LootFeeds
 [Item Loot]: ./ItemLoot
 [Currency Loot]: ./CurrencyLoot
 [Money Loot]: ./MoneyLoot
@@ -55,8 +49,10 @@ While there is a [Loot History] feature in RPGLootFeed, having a chat tab for lo
 [Profession Skill Gains]: ./ProfessionSkillGains
 [Party/Group Loot]: ./PartyGroupLoot
 [Travel Points]: ./TravelPoints
+[Positioning, Sizing, Styling, etc.]: ./Visual
 [Positioning]: ./Positioning
 [Sizing]: ./Sizing
 [Styling]: ./Styling
+[General Features]: ./GeneralFeatures
 [Loot History]: ./LootHistory
 
