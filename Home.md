@@ -22,7 +22,7 @@ If you'd like the game's default XP Gain text to stop showing in the middle of t
 
 ### Terminology - Anatomy of the Loot Feed(s)
 
-<img src="./Terminology.png" alt="A screenshot of 4 rows of RPGLootFeed with annotations on various elements of the rows." width="400"/>
+<img src="./Terminology.png" alt="A screenshot of 4 rows of RPGLootFeed with annotations on various elements of the rows." width="800"/>
 
 TODO
 

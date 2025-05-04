@@ -2,7 +2,7 @@
 
 Sizing of the various elements of the feed as well as the feed itself.
 
-<img src="./Visual/Sizing_Explanation.png" alt="A screenshot of 4 rows of RPGLootFeed with annotations on sizing parameters of the rows." width="400"/>
+<img src="./Visual/Sizing_Explanation.png" alt="A screenshot of 4 rows of RPGLootFeed with annotations on sizing parameters of the rows." width="800"/>
 
 The image above shows the various elements of a loot feed row. The following is a brief description of each element, from top left to bottom right:
 
