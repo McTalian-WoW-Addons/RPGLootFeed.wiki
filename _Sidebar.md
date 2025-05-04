@@ -8,6 +8,7 @@
       * [Positioning](./Positioning)
       * [Sizing](./Sizing)
       * [Styling](./Styling)
+      * [Animations](./Animations)
     * [Loot Feeds](./LootFeeds)
       * [Item Loot](./ItemLoot)
       * [Currency Loot](./CurrencyLoot)

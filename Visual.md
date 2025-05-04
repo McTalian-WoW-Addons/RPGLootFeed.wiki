@@ -8,6 +8,7 @@ Currently there are two configurable "feed" frames/windows: The "Main Feed" and 
 
 [Animations] offer customization options for row entry and exit, hover effects, quantity update animations, etc.
 
+[Party/Group Loot]: ./PartyGroupLoot
 [Positioning]: ./Positioning
 [Sizing]: ./Sizing
 [Styling]: ./Styling
