@@ -47,3 +47,16 @@ Currently there are two configurable "feed" frames/windows: The "Main Feed" and 
 
 While there is a [Loot History] feature in RPGLootFeed, having a chat tab for loot can be enough for some players. If you prefer to see the loot history in the RPGLootFeed style, though, you can enable the Loot History feature in the settings.
 
+[Item Loot]: ./ItemLoot
+[Currency Loot]: ./CurrencyLoot
+[Money Loot]: ./MoneyLoot
+[Experience Gains]: ./ExperienceGains
+[Faction Reputation]: ./FactionReputation
+[Profession Skill Gains]: ./ProfessionSkillGains
+[Party/Group Loot]: ./PartyGroupLoot
+[Travel Points]: ./TravelPoints
+[Positioning]: ./Positioning
+[Sizing]: ./Sizing
+[Styling]: ./Styling
+[Loot History]: ./LootHistory
+
