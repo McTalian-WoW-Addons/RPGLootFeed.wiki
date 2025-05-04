@@ -4,6 +4,7 @@
     * [Recommended Additional AddOns](./Home#recommended-additional-addons)
     * [Terminology - Anatomy of the Loot Feed(s)](./Home#terminology---anatomy-of-the-loot-feeds)
   * [Configuration and Customization](./Home#configuration-and-customization)
+    * [Blizzard Overrides](./BlizzardOverrides)
     * [Positioning, Sizing, Styling, etc.](./Visual)
       * [Positioning](./Positioning)
       * [Sizing](./Sizing)
