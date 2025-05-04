@@ -1,5 +1,3 @@
-# General Features
-
 This page contains summary information about the general features of RPGLootFeed that are not specific to any one loot feed type. For more information about the various loot feeds, please visit the [Loot Feeds] page.
 
 ## Loot History

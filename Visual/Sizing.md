@@ -1,6 +1,6 @@
-# Sizing
+Customize the sizing of the various elements of the feed as well as the feed itself.
 
-Sizing of the various elements of the feed as well as the feed itself.
+## Explanation of Sizing Parameters
 
 <img src="./Visual/Sizing_Explanation.png" alt="A screenshot of 4 rows of RPGLootFeed with annotations on sizing parameters of the rows." width="800"/>
 
@@ -13,3 +13,7 @@ The image above shows the various elements of a loot feed row. The following is 
 * **Feed Width**: The width of the feed frame.
 
 Each of these values can be set for the Main Feed and the Party Feed independently. The Main Feed is the default feed that shows all loot, while the Party Feed, if enabled, only shows items that party or raid members looted.
+
+## Sizing Options
+
+TODO

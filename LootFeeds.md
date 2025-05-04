@@ -1,5 +1,3 @@
-# Loot Feeds
-
 RPGLootFeed doesn't just show you the items you looted! It supports multiple "data feeds" along with many customization options for each one.
 
 - [Item Loot] - All actual "items" that you loot: equippable items, consumables, crafting reagents, etc.

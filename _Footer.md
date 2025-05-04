@@ -1,4 +1,4 @@
-### Links
+## Links
 
 - [RLF on CurseForge](https://www.curseforge.com/wow/addons/rpglootfeed)
 - [RLF on WoWInterface](https://www.wowinterface.com/downloads/info26799-RPGLootFeed.html)
