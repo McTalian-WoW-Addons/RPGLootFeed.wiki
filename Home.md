@@ -1,6 +1,6 @@
 # Welcome to the RPGLootFeed wiki!
 
-[![A seemingly magical wooden chest with the lid half open has glowing contents inside](./RPGLootFeed_logo.png)](./Home)
+<a href="./Home"><img src="./RPGLootFeed_logo.png" alt="A seemingly magical wooden chest with the lid half open has glowing contents inside" width="400"/></a>
 
 Thank you for checking out RPGLootFeed! Feel free to join the [Discord](https://discord.gg/czRYVWhe33) to ask questions, report bugs, or just chat the author or other users. You can also report bugs or request features on the [GitHub Issues page](https://github.com/Mctalian/RPGLootFeed/issues/new/choose).
 
