@@ -6,6 +6,9 @@ Currently there are two configurable "feed" frames/windows: The "Main Feed" and 
 
 [Styling] includes font customization, background colors, borders, and more.
 
+[Animations] offer customization options for row entry and exit, hover effects, quantity update animations, etc.
+
 [Positioning]: ./Positioning
 [Sizing]: ./Sizing
 [Styling]: ./Styling
+[Animations]: ./Animations

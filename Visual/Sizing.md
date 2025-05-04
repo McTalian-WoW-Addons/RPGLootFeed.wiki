@@ -16,4 +16,8 @@ Each of these values can be set for the Main Feed and the Party Feed independent
 
 ## Sizing Options
 
-TODO
+<img src="./Visual/Sizing_Options.png" alt="A screenshot of the sizing section of RPGLootFeed options panel with the rest of the sections faded to enhance focus on the pertinent options." width="800"/>
+
+The Party Loot Frame Sizing options will only be visible if the Party Loot Feed is enabled AND the Separate Frame option is enabled.The sizing options for the Party Loot Frame are also available in the [Part Loot Config] options section. Party Loot Frame sizing values can also be copied from the Main Feed sizing values by clicking the "Copy Sizing from Main Frame" button.
+
+[Party Loot Config]: ./PartyGroupLoot
