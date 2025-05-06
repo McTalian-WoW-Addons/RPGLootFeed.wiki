@@ -8,6 +8,6 @@ If you prefer to fine-tune the positioning of the feed frames, you can do so in 
 
 <img src="./Visual/Positioning_Options.png" alt="A screenshot of the positioning section of RPGLootFeed options panel with the rest of the sections faded to enhance focus on the pertinent options." width="800"/>
 
-The Party Loot Frame Positioning options will only be visible if the Party Loot Feed is enabled AND the Separate Frame option is enabled. The positioning options for the Party Loot Frame are also available in the [Part Loot Config] options section.
+The Party Loot Frame Positioning options will only be visible if the Party Loot Feed is enabled AND the Separate Frame option is enabled. The positioning options for the Party Loot Frame are also available in the [Party Loot Config] options section.
 
 [Party Loot Config]: ./PartyGroupLoot
