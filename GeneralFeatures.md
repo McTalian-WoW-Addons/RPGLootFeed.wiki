@@ -4,11 +4,11 @@ This page contains summary information about the general features of RPGLootFeed
 
 The minimap icon can be enabled to allow quick access to the addon options and other features. Once enabled, you can drag the icon around the minimap to place it where you want.
 
-<img src="./MinimapHover.png" alt="A screenshot of the tooltip when hovering over the RPGLootFeed minimap icon, it shows the addon version and left-click and right-click actions." width="800"/>
+<img src="./MinimapHover.png" alt="A screenshot of the tooltip when hovering over the RPGLootFeed minimap icon, it shows the addon version and left-click and right-click actions." width="400"/>
 
 Left-clicking on the the icon will open the options menu. Right-clicking provides a menu with a few quick actions including clearing the feed, showing the loot history (if enabled), and showing addon notifications.
 
-<img src="./MinimapRightClick.png" alt="A screenshot of the right-click menu of the minimap icon, it has a features." width="800"/>
+<img src="./MinimapRightClick.png" alt="A screenshot of the right-click menu of the minimap icon, it has a features." width="400"/>
 
 ## Loot History
 
