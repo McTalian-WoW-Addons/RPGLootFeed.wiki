@@ -6,6 +6,8 @@ Thank you for checking out RPGLootFeed! Feel free to join the [Discord] to ask q
 
 This wiki includes information about the various features of RPGLootFeed and how you can configure the addon to meet your needs.
 
+If you prefer videos, I made a [Settings Overview](https://www.youtube.com/watch?v=0skDe4MK48g) video which covers a lot of this content as well.
+
 ## Getting Started
 
 Before using RPGLootFeed, you may want to learn a few quick things about the addon so you can properly configure it.
