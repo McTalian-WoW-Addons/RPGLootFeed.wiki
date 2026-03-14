@@ -37,21 +37,16 @@ The image above shows the various elements of a loot feed row. The following is 
 
 Please visit the relevant pages for more detailed information about customizing the various features of RPGLootFeed.
 
-* [Blizzard Overrides]
-* [Positioning, Sizing, Styling, etc.]
-  * [Positioning]
-  * [Sizing]
-  * [Styling]
-  * [Animations]
-* [Loot Feeds]
-  * [Item Loot]
-  * [Currency Loot]
-  * [Money Loot]
-  * [Experience Gains]
-  * [Faction Reputation]
-  * [Profession Skill Gains]
-  * [Party/Group Loot]
-  * [Travel Points]
+RPGLootFeed supports multiple loot feed frames. Each frame is a fully independent unit with its own appearance and feature settings. The Main frame is always present; you can create up to 5 frames total for purpose-specific feeds.
+
+The settings panel is organized as:
+
+* **⚙ Global** — addon-wide settings, [Blizzard Overrides], and About
+* **Per-Frame** — each frame has:
+  * **[Appearance]**: [Positioning], [Sizing], [Styling], [Animations]
+  * **Loot Feeds**: [Item Loot], [Currency Loot], [Money Loot], [Experience Gains], [Faction Reputation], [Profession Skill Gains], [Party/Group Loot], [Travel Points]
+* **+ New Frame** — create additional frames
+* **Manage Frames** — rename or delete frames
 * [General Features]
   * [Loot History]
 
@@ -59,13 +54,12 @@ Please visit the relevant pages for more detailed information about customizing 
 [GitHub Issues page]: https://github.com/Mctalian/RPGLootFeed/issues/new/choose
 [Speedy AutoLoot]: https://www.curseforge.com/wow/addons/speedyautoloot
 
+[Appearance]: ./Appearance
 [Blizzard Overrides]: ./BlizzardOverrides
-[Positioning, Sizing, Styling, etc.]: ./Visual
 [Positioning]: ./Positioning
 [Sizing]: ./Sizing
 [Styling]: ./Styling
 [Animations]: ./Animations
-[Loot Feeds]: ./LootFeeds
 [Item Loot]: ./ItemLoot
 [Currency Loot]: ./CurrencyLoot
 [Money Loot]: ./MoneyLoot

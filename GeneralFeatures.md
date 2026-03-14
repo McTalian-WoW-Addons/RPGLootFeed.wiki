@@ -14,7 +14,7 @@ Left-clicking on the the icon will open the options menu. Right-clicking provide
 
 While there is a [Loot History] feature in RPGLootFeed, having a chat tab for loot can be enough for some players. If you prefer to see the loot history in the RPGLootFeed style, though, you can enable the Loot History feature in the settings. Once enabled, you can specify the number of rows of history to store.
 
-When Loot History is enabled, by default a "spellbook" icon will be visible to the bottom left of the main frame feed and clicking on it will toggle history mode. You can disable this "tab" in the settings if you prefer to not have it visible, but then you can only show history by using the minimap icon (if enabled) or the command `/rlf history`.
+When Loot History is enabled, by default a "spellbook" icon will be visible to the bottom left of each frame's feed and clicking on it will toggle history mode. You can disable this "tab" in the settings if you prefer to not have it visible, but then you can only show history by using the minimap icon (if enabled) or the command `/rlf history`.
 
 ## Item/Currency Tooltips
 

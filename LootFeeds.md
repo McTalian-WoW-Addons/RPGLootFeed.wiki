@@ -1,5 +1,7 @@
 RPGLootFeed doesn't just show you the items you looted! It supports multiple "data feeds" along with many customization options for each one.
 
+Each loot feed can be enabled or disabled independently **per frame**. This means you can create separate frames for different purposes — for example, one frame for item loot and another for currencies and reputation.
+
 - [Item Loot] - All actual "items" that you loot: equippable items, consumables, crafting reagents, etc.
 - [Currency Loot] (Retail only, > Shadowlands) - Valorstones, expansion/patch-specific upgrade crests, profession specialization points, etc.
 - [Money Loot] - Gold, silver, and copper gained (or lost).
@@ -8,6 +10,7 @@ RPGLootFeed doesn't just show you the items you looted! It supports multiple "da
 - [Profession Skill Gains] - When your skill in mining, fishing, enchanting, etc. increases.
 - [Party/Group Loot] - Items that are looted by other players in your party or raid group.
 - [Travel Points] (Retail only) - The Trading Post "Traveler's Journey" points that are earned by completing activities each month.
+- [Transmog] (Retail only) - Newly collected transmog appearances.
 
 [Item Loot]: ./ItemLoot
 [Currency Loot]: ./CurrencyLoot
@@ -17,4 +20,5 @@ RPGLootFeed doesn't just show you the items you looted! It supports multiple "da
 [Profession Skill Gains]: ./ProfessionSkillGains
 [Party/Group Loot]: ./PartyGroupLoot
 [Travel Points]: ./TravelPoints
+[Transmog]: ./Transmog
 
