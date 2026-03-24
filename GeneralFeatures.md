@@ -20,6 +20,12 @@ When Loot History is enabled, by default a "spellbook" icon will be visible to t
 
 You can enable showing tooltips when hovering over item or currency rows in the feed. Once enabled, you can also choose to only show when holding the SHIFT key.
 
+## Mouse Interactions
+
+The feed's mouse interaction behavior can be configured in the **General > Interactions** section of the options panel.
+
+- **Disable Mouse Interactions In Combat**: When enabled, all loot feed rows become fully click-through during combat. This prevents the feed from intercepting mouse clicks that would otherwise interfere with camera rotation, targeting, or other gameplay inputs. Rows are automatically made interactive again once combat ends. This setting is enabled by default.
+
 ## Secondary Row Text
 
 Secondary row text can be enabled from the Miscellaneous section of the Features tab of the settings. It is also available in [Styling] settings. For more information on Secondary row text, please see the [Terminology] section of the [Home] page.
