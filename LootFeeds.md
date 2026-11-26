@@ -9,6 +9,7 @@ Each loot feed can be enabled or disabled independently **per frame**. This mean
 - [Faction Reputation] - Reputation gained with factions including "Major Factions", "Paragon Factions", and Delve Companion Experience.
 - [Profession Skill Gains] - When your skill in mining, fishing, enchanting, etc. increases.
 - [Party/Group Loot] - Items that are looted by other players in your party or raid group.
+- [Loot Rolls] - Group loot rolls (Need, Greed, Transmog, Disenchant, Pass) with the result and everyone's rolls, so you can roll without the default roll windows.
 - [Travel Points] (Retail only) - The Trading Post "Traveler's Journey" points that are earned by completing activities each month.
 - [Transmog] (Retail only) - Newly collected transmog appearances.
 
@@ -19,6 +20,7 @@ Each loot feed can be enabled or disabled independently **per frame**. This mean
 [Faction Reputation]: ./FactionReputation
 [Profession Skill Gains]: ./ProfessionSkillGains
 [Party/Group Loot]: ./PartyGroupLoot
+[Loot Rolls]: ./LootRolls
 [Travel Points]: ./TravelPoints
 [Transmog]: ./Transmog
 

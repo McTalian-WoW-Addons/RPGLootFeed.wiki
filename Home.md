@@ -31,7 +31,7 @@ The image above shows the various elements of a loot feed row. The following is 
 * **Loot Item Icon**: The icon of the item that was looted. This is clickable and will open the item tooltip.
 * **Primary Row Text**: The primary text of the row. This is usually the name of the item that was looted or the faction name for reputation gains. This also includes the "looted quantity" like "x5".
 * **Secondary Row Text**: The secondary text of the row. This is usually contextual information like vendor or auction house pricing information, tertiary stats and/or sockets on gear, progress to the next level/milestone, etc.
-* **Item Count Text, etc.**: Each feature will call this a slightly different term and will use this text differently. It will always be "after" the primary row text and any font sizes that impact the primary row text will also impact this text. For the [Item Loot] feature, this is the total number of items available to your character (inventory, bank, warband bank, etc.). For the [Currency Loot] feature, this is the total number of that currency you have. For the [Experience Gains] feature, this is your character's current level. For the [Faction Reputation] feature, this shows your current Major Faction rank. For the [Profession Skill Gains] feature, this is the "delta" for your skill changes (i.e. +1, +5, etc.) and will update if you gain skill again before the row disappears. This text is individually configurable for each feature.
+* **Item Count Text, etc.**: Each feature will call this a slightly different term and will use this text differently. It will always be "after" the primary row text and any font sizes that impact the primary row text will also impact this text. For the [Item Loot] feature, this is the total number of items available to your character (inventory, bank, warband bank, etc.), or, if you turn on **Show Bag and Bank Counts** in [General Features], how many are in your bags, your bank, and your warband bank. For the [Currency Loot] feature, this is the total number of that currency you have. For the [Experience Gains] feature, this is your character's current level. For the [Faction Reputation] feature, this shows your current Major Faction rank. For the [Profession Skill Gains] feature, this is the "delta" for your skill changes (i.e. +1, +5, etc.) and will update if you gain skill again before the row disappears. This text is individually configurable for each feature.
 
 ## Configuration and Customization
 
@@ -41,14 +41,17 @@ RPGLootFeed supports multiple loot feed frames. Each frame is a fully independen
 
 The settings panel is organized as:
 
-* **⚙ Global** — addon-wide settings, [Blizzard Overrides], and About
+* **Global pages** — settings that apply to the whole addon:
+  * **General** — quick actions and the minimap icon
+  * **Feed Options**, **Loot History**, **Tooltip Options**, and **Interactions** (see [General Features])
+  * **[Blizzard Overrides]** (shown as Blizzard UI in the panel)
+  * **[Open Containers]** — automatically open containers in your bags
+  * **About**
 * **Per-Frame** — each frame has:
   * **[Appearance]**: [Positioning], [Sizing], [Styling], [Animations]
-  * **Loot Feeds**: [Item Loot], [Currency Loot], [Money Loot], [Experience Gains], [Faction Reputation], [Profession Skill Gains], [Party/Group Loot], [Travel Points]
+  * **Loot Feeds**: [Item Loot], [Currency Loot], [Money Loot], [Experience Gains], [Faction Reputation], [Profession Skill Gains], [Party/Group Loot], [Loot Rolls], [Travel Points], [Transmog]
 * **+ New Frame** — create additional frames
 * **Manage Frames** — rename or delete frames
-* [General Features]
-  * [Loot History]
 
 [Discord]: https://discord.gg/czRYVWhe33
 [GitHub Issues page]: https://github.com/Mctalian/RPGLootFeed/issues/new/choose
@@ -67,6 +70,8 @@ The settings panel is organized as:
 [Faction Reputation]: ./FactionReputation
 [Profession Skill Gains]: ./ProfessionSkillGains
 [Party/Group Loot]: ./PartyGroupLoot
+[Loot Rolls]: ./LootRolls
+[Open Containers]: ./OpenContainers
 [Travel Points]: ./TravelPoints
 [General Features]: ./GeneralFeatures
 [Loot History]: ./LootHistory

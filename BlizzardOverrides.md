@@ -19,6 +19,13 @@ RPGLootFeed allows you to override or disable various Blizzard UI features that 
 
 If there are more Blizzard UI features related to loot that you would like to configure, please let me know and I will do my best to add them.
 
+## Group Loot
+
+* **Disable Loot History Auto-Open**: Stops Blizzard's Loot History window from opening by itself when loot drops from a boss. Typing `/loot` still opens it whenever you want.
+* **Hide Blizzard Loot Roll Windows**: Hides Blizzard's Need/Greed/Pass windows for rolls RPGLootFeed is showing in the feed. It needs the [Loot Rolls] feature enabled on a frame and row interaction turned on. Any roll the feed doesn't show still gets Blizzard's window, and so does a row with **Show Roll Buttons** turned off (a results-only row), since there would be nothing in the feed to click.
+
 ## Blizzard UI Options
 
 <img src="./BlizzardUI_Options.png" alt="A screenshot of RPGLootFeed options for overriding and/or disabling various Blizzard features." width="800"/>
+
+[Loot Rolls]: ./LootRolls
