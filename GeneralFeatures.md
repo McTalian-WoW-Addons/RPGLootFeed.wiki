@@ -22,7 +22,7 @@ Settings that change how every feed shows its rows.
 
 * **Show '1' Quantity**: If enabled, the quantity `x1` is shown for loot that has a quantity of 1. If disabled, single-quantity loot shows no quantity at all.
 * **Hide All Icons**: Hides all icons in the loot feed.
-* **Show Bag and Bank Counts**: Replaces the total item count with where the items are: an icon and number for your bags, your bank (including the reagent bank), and your warband bank, leaving out places that hold none. For example `[bag] 12  [bank] 30`. This only applies to [Item Loot], and only when the item count text is enabled for the frame. Off by default.
+* **Show Bag and Bank Counts**: Replaces the total item count with where the items are: an icon and number for your bags, your bank (including the reagent bank), and your warband bank, leaving out places that hold none. For example `[bag] 12  [bank] 30`. This only applies to [Item Loot], and only when the item count text is enabled for the frame. A legend under the option shows which icon means what. The bag and bank icons are [Twemoji](https://github.com/twitter/twemoji) graphics (CC-BY 4.0), also credited on the in-game About page. Off by default.
 
 ## Loot History
 
